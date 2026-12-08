@@ -1,0 +1,32 @@
+---
+import Base from "../layouts/Base.astro";
+import PaperList from "../components/PaperList.astro";
+import { about, profile, publications } from "../content";
+
+const selected = publications.filter((paper) => paper.selected);
+---
+
+<Base
+  title={`${profile.nameEn} — ${profile.role}`}
+  description={`${profile.nameEn} is a ${profile.role}. Academic homepage.`}
+>
+  <section class="about" aria-labelledby="about-heading">
+    <h2 id="about-heading">About</h2>
+    {
+      about.map((block) => (
+        <p>
+          {typeof block === "string"
+            ? block
+            : block.map((part) =>
+                typeof part === "string" ? (
+                  part
+                ) : (
+                  <span class="advisor">{part.advisor}</span>
+                ),
+              )}
+        </p>
+      ))
+    }
+  </section>
+  {selected.length > 0 && <PaperList papers={selected} heading="Selected Publications" viewAll />}
+</Base>

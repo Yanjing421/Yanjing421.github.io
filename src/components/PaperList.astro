@@ -1,0 +1,75 @@
+---
+import type { Publication } from "../content";
+
+interface Props {
+  papers: Publication[];
+  heading: string;
+  viewAll?: boolean;
+}
+
+const { papers, heading, viewAll = false } = Astro.props;
+const headingId = heading.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+function paperId(title: string): string {
+  const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return slug || "paper";
+}
+---
+
+<section class="pub-section" aria-labelledby={headingId}>
+  <div class="section-head">
+    <h2 id={headingId}>{heading}</h2>
+    {
+      viewAll && (
+        <a class="view-all" href="/publications">
+          View All <span aria-hidden="true">→</span>
+        </a>
+      )
+    }
+  </div>
+
+  {
+    papers.length === 0 ? (
+      <p class="empty">No publications yet.</p>
+    ) : (
+      <div class="papers">
+        {papers.map((paper, index) => (
+          <article class="paper" id={paperId(paper.title)}>
+            <figure class="paper-figure">
+              <a class="figure-link" href={paper.figure.src}>
+                <img
+                  src={paper.figure.src}
+                  alt={paper.figure.alt}
+                  width="800"
+                  height="500"
+                  loading={index === 0 ? "eager" : "lazy"}
+                  decoding="async"
+                />
+              </a>
+              <figcaption>{paper.figure.caption}</figcaption>
+            </figure>
+            <div class="paper-body">
+              <h3>{paper.title}</h3>
+              <p class="authors">
+                {
+                  paper.authors.map((author) => (
+                    <span class="author"><span class:list={{ me: author.self }}>{author.name}</span>{author.corresponding && <sup class="dagger"><span class="sr-only">, corresponding author</span><span aria-hidden="true">†</span></sup>}</span>
+                  ))
+                }
+              </p>
+              {paper.authors.some((author) => author.corresponding) && (
+                <p class="author-note" aria-hidden="true">
+                  † Corresponding author
+                </p>
+              )}
+              <p class="venue">
+                {paper.venue}, {paper.year}
+              </p>
+              <p class="summary">{paper.summary}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    )
+  }
+</section>

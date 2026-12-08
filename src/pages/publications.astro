@@ -1,0 +1,14 @@
+---
+import Base from "../layouts/Base.astro";
+import PaperList from "../components/PaperList.astro";
+import { profile, publications } from "../content";
+
+const papers = [...publications].sort((a, b) => b.year - a.year);
+---
+
+<Base
+  title={`Publications — ${profile.nameEn}`}
+  description={`Publications by ${profile.nameEn}.`}
+>
+  <PaperList papers={papers} heading="Publications" />
+</Base>
