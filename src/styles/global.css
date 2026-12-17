@@ -312,7 +312,7 @@ main > .pub-section:first-child {
   gap: 0.85rem;
   align-items: start;
   padding: 0.85rem;
-  border: 1px solid var(--line);
+  border: 2px solid #cfc4b4;
   border-radius: 16px;
   background: #fff;
   box-shadow: 0 1px 2px rgba(40, 32, 16, 0.04);
@@ -326,7 +326,7 @@ main > .pub-section:first-child {
 
 .paper:hover,
 .paper:focus-within {
-  border-color: #e3d5bc;
+  border-color: #b7a78f;
 }
 
 .paper-figure {
