@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Decision-directed probe</title>
+  <rect width="800" height="500" fill="#f7f4ee"/>
+  <rect x="300" y="70" width="200" height="64" rx="12" fill="#fff" stroke="#5e564c" stroke-width="2"/>
+  <text x="400" y="108" text-anchor="middle" font-size="16" fill="#3f3a33" font-family="sans-serif">frozen policy</text>
+  <path d="M340 134 L220 200 M400 134 V200 M460 134 L580 200" fill="none" stroke="#c4a35a" stroke-width="3"/>
+  <rect x="110" y="200" width="180" height="70" rx="12" fill="#efe6d6"/>
+  <rect x="310" y="200" width="180" height="70" rx="12" fill="#e4c37a"/>
+  <rect x="510" y="200" width="180" height="70" rx="12" fill="#c4a35a"/>
+  <text x="200" y="242" text-anchor="middle" font-size="16" fill="#3f3a33" font-family="sans-serif">continue</text>
+  <text x="400" y="242" text-anchor="middle" font-size="16" fill="#3f3a33" font-family="sans-serif">recover</text>
+  <text x="600" y="242" text-anchor="middle" font-size="16" fill="#2c2416" font-family="sans-serif">probe</text>
+  <text x="400" y="360" text-anchor="middle" font-size="16" fill="#3f3a33" font-family="sans-serif">probe only when its net return is higher</text>
+</svg>

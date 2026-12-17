@@ -121,22 +121,23 @@ export const about: AboutBlock[] = [
 export const publications: Publication[] = [
   {
     title:
-      "Threshold-Aware Distributed Control for Persistent Monitoring and Maintenance of Dynamic Networks",
+      "To Probe or Not to Probe: Decision-Directed Active Verification for Vision-Language-Action Models",
     authors: [
-      { name: "Yun Gao" },
       { name: "Yanjing Huang", self: true },
-      { name: "Yang Shi" },
-      { name: "Kaishun Wu" },
+      { name: "Wenhan Li" },
+      { name: "Jiawen Wang" },
+      { name: "Yunxin Tang" },
       { name: "Yiding Ji" },
     ],
-    venue: "IEEE Transactions on Automation Science and Engineering (under review)",
+    venue:
+      "The IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR) 2027 (under review)",
     summary:
-      "Couples persistent monitoring and maintenance through spectral epidemic risk, with smooth threshold-gated transitions between the two tasks. Robots coordinate using risk-weighted power diagrams and dynamic Fermat–Weber points.",
+      "Poses post-execution verification on a frozen π0 policy as a budget-aware choice among continuation, recovery, and a short probe. A decision network probes only when the predicted recovery advantage beats both direct alternatives.",
     selected: true,
     figure: {
-      src: "/figures/threshold-network.svg",
-      alt: "Schematic of a network with a risk threshold and a few nodes marked for maintenance.",
-      caption: "Schematic of threshold-gated monitoring and maintenance.",
+      src: "/figures/vla-probe.svg",
+      alt: "Schematic of a frozen policy choosing among continue, recover, and a short probe.",
+      caption: "Schematic of decision-directed verification: continue, recover, or probe.",
     },
   },
   {
@@ -148,9 +149,9 @@ export const publications: Publication[] = [
       { name: "Xianzhe Cheng" },
       { name: "Yun Gao" },
     ],
-    venue: "2026 American Control Conference (ACC), Oral Presentation",
+    venue: "2026 American Control Conference (ACC). IEEE, 2026. pp. 2631–2636",
     summary:
-      "Models diffusion on a time-varying, reliability-weighted communication graph as node-level SIR dynamics. Transmission and mobility are controlled together so a robot swarm can spread information without wasting energy or coverage.",
+      "Models diffusion on a time-varying, reliability-weighted communication graph as node-level SIR dynamics. Transmission and mobility are chosen together, trading off coverage, communication energy, redundant transmission, and movement.",
     selected: true,
     figure: {
       src: "/figures/sir-swarm.svg",
@@ -168,9 +169,10 @@ export const publications: Publication[] = [
       { name: "Yang Shi" },
       { name: "Yun Gao" },
     ],
-    venue: "2026 American Control Conference (ACC), Oral Presentation",
+    venue:
+      "2026 American Control Conference (ACC), New Orleans, LA, USA, 2026, pp. 2645–2650",
     summary:
-      "Treats multi-UAV ergodic coverage as flow matching between the team visitation measure and a task density. A distributed plan is paired with bounded residual policy learning so the nominal trajectory stays safe under mismatch.",
+      "Treats multi-UAV ergodic coverage as flow matching between the team visitation measure and a task density. Receding-horizon planning stays with the nominal trajectory, while bounded residual policy learning absorbs model mismatch.",
     selected: true,
     figure: {
       src: "/figures/uav-coverage.svg",
@@ -187,36 +189,14 @@ export const publications: Publication[] = [
       { name: "Kaishun Wu" },
       { name: "Yiding Ji" },
     ],
-    venue: "23rd IFAC World Congress, Oral Presentation",
+    venue: "23rd IFAC World Congress",
     summary:
-      "Screens compromised neighbor states with an adaptive safety belt and reconstructs adversarial perturbations from prediction residuals. A dual-layer compensator corrects geometric and dynamical deviations under coordinated attacks.",
-    selected: true,
+      "Studies adaptive filtering and compensation so coverage control can keep working under coordinated cyber attacks.",
+    selected: false,
     figure: {
       src: "/figures/resilient-coverage.svg",
       alt: "Schematic of a coverage region with one compromised neighbor filtered out and a compensation correction.",
       caption: "Schematic of filtering and compensation under a coordinated attack.",
-    },
-  },
-  {
-    title:
-      "Modeling and Analyzing an Opinion Network Dynamics Considering the Environmental Factor",
-    authors: [
-      { name: "Fulian Yin" },
-      { name: "Jinxia Wang" },
-      { name: "Xinyi Jiang" },
-      { name: "Yanjing Huang", self: true },
-      { name: "Qianyi Yang" },
-      { name: "Jianhong Wu" },
-    ],
-    venue: "Mathematical Biosciences and Engineering, 20(9): 16866–16885",
-    year: 2023,
-    summary:
-      "Models how opinions move on a network when an environmental factor changes the way they spread.",
-    selected: true,
-    figure: {
-      src: "/figures/opinion-network.svg",
-      alt: "Schematic of an opinion network with an external environmental input.",
-      caption: "Schematic of an opinion network with an environmental factor.",
     },
   },
   {
@@ -231,10 +211,10 @@ export const publications: Publication[] = [
       { name: "Yin Fulian" },
     ],
     venue:
-      "4th International Conference on Machine Learning and Computer Application, pp. 327–332",
+      "4th International Conference on Machine Learning and Computer Application, 327–332",
     summary:
       "Models information dissemination on networks that couple online and offline channels, and quantifies how the two layers interact.",
-    selected: true,
+    selected: false,
     figure: {
       src: "/figures/coupled-networks.svg",
       alt: "Schematic of an online layer and an offline layer joined by a few cross links.",
