@@ -63,7 +63,7 @@ function paperId(title: string): string {
                 </p>
               )}
               <p class="venue">
-                {paper.venue}, {paper.year}
+                {paper.year !== undefined ? `${paper.venue}, ${paper.year}` : paper.venue}
               </p>
               <p class="summary">{paper.summary}</p>
             </div>

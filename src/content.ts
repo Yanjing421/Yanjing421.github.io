@@ -10,7 +10,7 @@
  * Clicking the image opens that same file larger.
  *
  * `selected: true` shows the paper on the homepage.
- * The publications page lists every paper, newest year first.
+ * Both lists follow the order of this array.
  *
  * An about entry is either a string or a list of strings and
  * `{ advisor: "Name" }` parts. Advisor names render in gold.
@@ -42,9 +42,10 @@ export type PaperFigure = {
 export type Publication = {
   title: string;
   authors: Author[];
-  /** Venue name, without the year. The year is shown after it. */
+  /** Venue line as it should appear. Include the year here when the citation states one. */
   venue: string;
-  year: number;
+  /** Optional. Shown after the venue only when set. */
+  year?: number;
   /** One or two sentences. */
   summary: string;
   figure: PaperFigure;
@@ -119,57 +120,125 @@ export const about: AboutBlock[] = [
 
 export const publications: Publication[] = [
   {
-    title: "Sparse Structure in Sequence Representations",
+    title:
+      "Threshold-Aware Distributed Control for Persistent Monitoring and Maintenance of Dynamic Networks",
     authors: [
-      { name: "Yanjing Huang", self: true, corresponding: true },
-      { name: "Alex Rivera" },
-      { name: "Mei Chen" },
+      { name: "Yun Gao" },
+      { name: "Yanjing Huang", self: true },
+      { name: "Yang Shi" },
+      { name: "Kaishun Wu" },
+      { name: "Yiding Ji" },
     ],
-    venue: "Placeholder Conference on Machine Learning",
-    year: 2026,
+    venue: "IEEE Transactions on Automation Science and Engineering (under review)",
     summary:
-      "Sequence models often spread probability across many latent features, which makes their behavior hard to read. This paper introduces a sparse penalty that concentrates each step on a few features while keeping accuracy on longer inputs.",
+      "Couples persistent monitoring and maintenance through spectral epidemic risk, with smooth threshold-gated transitions between the two tasks. Robots coordinate using risk-weighted power diagrams and dynamic Fermat–Weber points.",
     selected: true,
     figure: {
-      src: "/figures/sparse-attention.svg",
-      alt: "Heatmap of attention weights with a bright diagonal and a second bright block away from the diagonal.",
-      caption: "Illustrative attention map over query and key positions.",
+      src: "/figures/threshold-network.svg",
+      alt: "Schematic of a network with a risk threshold and a few nodes marked for maintenance.",
+      caption: "Schematic of threshold-gated monitoring and maintenance.",
     },
   },
   {
-    title: "A Modular Pipeline for Multimodal Experiments",
+    title:
+      "Optimal Control of Information Diffusion in Swarm Robotics via a Policy-Driven SIR Model",
     authors: [
-      { name: "Mei Chen" },
       { name: "Yanjing Huang", self: true },
-      { name: "Alex Rivera", corresponding: true },
+      { name: "Hao Gao" },
+      { name: "Xianzhe Cheng" },
+      { name: "Yun Gao" },
     ],
-    venue: "Journal of Placeholder Studies",
-    year: 2025,
+    venue: "2026 American Control Conference (ACC), Oral Presentation",
     summary:
-      "Multimodal experiments tangle encoding, alignment, and evaluation into one training run. We separate those stages so a single modality can be replaced without retraining the others.",
+      "Models diffusion on a time-varying, reliability-weighted communication graph as node-level SIR dynamics. Transmission and mobility are controlled together so a robot swarm can spread information without wasting energy or coverage.",
     selected: true,
     figure: {
-      src: "/figures/encoder-decoder.svg",
-      alt: "Diagram of tokens passing through an encoder, a latent variable z, and a decoder to produce output tokens.",
-      caption: "Placeholder diagram of an encoder–decoder pipeline.",
+      src: "/figures/sir-swarm.svg",
+      alt: "Schematic of susceptible, infected, and recovered compartments linked to a small robot communication graph.",
+      caption: "Schematic of policy-driven SIR diffusion on a swarm graph.",
     },
   },
   {
-    title: "How Learning-Rate Schedules Shape Small Models",
+    title:
+      "MUFM-RPL: Multi-UAV Flow Matching for Distributed Ergodic Coverage with Residual Policy Learning",
     authors: [
+      { name: "Hao Gao" },
       { name: "Yanjing Huang", self: true },
-      { name: "Mei Chen", corresponding: true },
-      { name: "Alex Rivera" },
+      { name: "Siyi Zhou" },
+      { name: "Yang Shi" },
+      { name: "Yun Gao" },
     ],
-    venue: "Workshop on Placeholder Methods",
-    year: 2025,
+    venue: "2026 American Control Conference (ACC), Oral Presentation",
     summary:
-      "We compare three learning-rate schedules on small models trained under one compute budget. The chart is a schematic placeholder, not a measured result.",
+      "Treats multi-UAV ergodic coverage as flow matching between the team visitation measure and a task density. A distributed plan is paired with bounded residual policy learning so the nominal trajectory stays safe under mismatch.",
     selected: true,
     figure: {
-      src: "/figures/schedule-comparison.svg",
-      alt: "Grouped bar chart comparing Baseline, Variant, and Proposed scores on Accuracy, F1, and Robustness. Proposed is highest in each group.",
-      caption: "Schematic score comparison. Not a measured result.",
+      src: "/figures/uav-coverage.svg",
+      alt: "Schematic of three UAVs covering a shaded task-density field.",
+      caption: "Schematic of multi-UAV coverage against a task density.",
+    },
+  },
+  {
+    title:
+      "Adaptive Filtering and Compensation for Resilient Coverage Control against Coordinated Cyber Attacks",
+    authors: [
+      { name: "Yun Gao" },
+      { name: "Yanjing Huang", self: true },
+      { name: "Kaishun Wu" },
+      { name: "Yiding Ji" },
+    ],
+    venue: "23rd IFAC World Congress, Oral Presentation",
+    summary:
+      "Screens compromised neighbor states with an adaptive safety belt and reconstructs adversarial perturbations from prediction residuals. A dual-layer compensator corrects geometric and dynamical deviations under coordinated attacks.",
+    selected: true,
+    figure: {
+      src: "/figures/resilient-coverage.svg",
+      alt: "Schematic of a coverage region with one compromised neighbor filtered out and a compensation correction.",
+      caption: "Schematic of filtering and compensation under a coordinated attack.",
+    },
+  },
+  {
+    title:
+      "Modeling and Analyzing an Opinion Network Dynamics Considering the Environmental Factor",
+    authors: [
+      { name: "Fulian Yin" },
+      { name: "Jinxia Wang" },
+      { name: "Xinyi Jiang" },
+      { name: "Yanjing Huang", self: true },
+      { name: "Qianyi Yang" },
+      { name: "Jianhong Wu" },
+    ],
+    venue: "Mathematical Biosciences and Engineering, 20(9): 16866–16885",
+    year: 2023,
+    summary:
+      "Models how opinions move on a network when an environmental factor changes the way they spread.",
+    selected: true,
+    figure: {
+      src: "/figures/opinion-network.svg",
+      alt: "Schematic of an opinion network with an external environmental input.",
+      caption: "Schematic of an opinion network with an environmental factor.",
+    },
+  },
+  {
+    title:
+      "Modeling and Quantification of Online and Offline Coupled Information Dissemination Networks",
+    authors: [
+      { name: "Zhang Zhiqiang" },
+      { name: "Huang Yanjing", self: true },
+      { name: "Xia Xinyu" },
+      { name: "She Yuwei" },
+      { name: "Jiang Xinyi" },
+      { name: "Yin Fulian" },
+    ],
+    venue:
+      "4th International Conference on Machine Learning and Computer Application, pp. 327–332",
+    summary:
+      "Models information dissemination on networks that couple online and offline channels, and quantifies how the two layers interact.",
+    selected: true,
+    figure: {
+      src: "/figures/coupled-networks.svg",
+      alt: "Schematic of an online layer and an offline layer joined by a few cross links.",
+      caption: "Schematic of coupled online and offline dissemination networks.",
     },
   },
 ];

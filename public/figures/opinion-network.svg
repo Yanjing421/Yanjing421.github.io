@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Opinion network</title>
+  <rect width="800" height="500" fill="#f7f4ee"/>
+  
+  <rect x="70" y="70" width="660" height="340" rx="16" fill="#fff"/>
+  <circle cx="200" cy="160" r="28" fill="#efe6d6"/><circle cx="340" cy="140" r="28" fill="#e4c37a"/><circle cx="500" cy="180" r="28" fill="#c4a35a"/><circle cx="250" cy="280" r="28" fill="#efe6d6"/><circle cx="420" cy="300" r="28" fill="#d9c7a0"/><circle cx="580" cy="270" r="28" fill="#c4a35a"/>
+  <path d="M228 160 H312 M368 150 L472 175 M228 190 L250 252 M368 168 L400 272 M528 200 L560 250 M278 280 H392 M448 300 L552 280" fill="none" stroke="#8a8175" stroke-width="2"/>
+  <rect x="80" y="150" width="36" height="160" rx="8" fill="#c4a35a" opacity="0.35"/>
+  <text x="98" y="340" text-anchor="middle" font-size="14" fill="#3f3a33" font-family="sans-serif">env</text>
+  <text x="400" y="440" text-anchor="middle" font-size="16" fill="#3f3a33" font-family="sans-serif">environmental factor</text>
+
+</svg>

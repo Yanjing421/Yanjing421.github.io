@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>SIR swarm</title>
+  <rect width="800" height="500" fill="#f7f4ee"/>
+  
+  <rect x="48" y="90" width="150" height="70" rx="12" fill="#efe6d6"/>
+  <rect x="248" y="90" width="150" height="70" rx="12" fill="#e4c37a"/>
+  <rect x="448" y="90" width="150" height="70" rx="12" fill="#c4a35a"/>
+  <text x="123" y="132" text-anchor="middle" font-size="16" fill="#3f3a33" font-family="sans-serif">Susceptible</text>
+  <text x="323" y="132" text-anchor="middle" font-size="16" fill="#3f3a33" font-family="sans-serif">Informed</text>
+  <text x="523" y="132" text-anchor="middle" font-size="16" fill="#3f3a33" font-family="sans-serif">Recovered</text>
+  <path d="M198 125 H248 M398 125 H448" stroke="#5e564c" stroke-width="3" marker-end="url(#a)"/>
+  <g fill="#fff" stroke="#5e564c" stroke-width="2">
+    <circle cx="180" cy="320" r="22"/><circle cx="300" cy="280" r="22"/><circle cx="430" cy="340" r="22"/><circle cx="560" cy="300" r="22"/><circle cx="640" cy="360" r="22"/>
+  </g>
+  <path d="M202 312 L278 290 M322 292 L408 330 M452 328 L538 308 M582 312 L618 348" fill="none" stroke="#c4a35a" stroke-width="3"/>
+  <text x="400" y="450" text-anchor="middle" font-size="16" fill="#3f3a33" font-family="sans-serif">reliability-weighted links</text>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#5e564c"/></marker></defs>
+
+</svg>

@@ -3,7 +3,7 @@ import Base from "../layouts/Base.astro";
 import PaperList from "../components/PaperList.astro";
 import { profile, publications } from "../content";
 
-const papers = [...publications].sort((a, b) => b.year - a.year);
+const papers = publications;
 ---
 
 <Base

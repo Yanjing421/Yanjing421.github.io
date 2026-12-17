@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <title>Coupled networks</title>
+  <rect width="800" height="500" fill="#f7f4ee"/>
+  
+  <rect x="70" y="60" width="660" height="150" rx="14" fill="#fff"/>
+  <rect x="70" y="270" width="660" height="150" rx="14" fill="#fff"/>
+  <text x="110" y="95" text-anchor="start" font-size="16" fill="#3f3a33" font-family="sans-serif">Online</text>
+  <text x="110" y="305" text-anchor="start" font-size="16" fill="#3f3a33" font-family="sans-serif">Offline</text>
+  <circle cx="180" cy="140" r="16" fill="#e4c37a" stroke="#5e564c" stroke-width="2"/><circle cx="320" cy="140" r="16" fill="#e4c37a" stroke="#5e564c" stroke-width="2"/><circle cx="460" cy="140" r="16" fill="#e4c37a" stroke="#5e564c" stroke-width="2"/><circle cx="600" cy="140" r="16" fill="#e4c37a" stroke="#5e564c" stroke-width="2"/>
+  <circle cx="220" cy="350" r="16" fill="#efe6d6" stroke="#5e564c" stroke-width="2"/><circle cx="380" cy="350" r="16" fill="#efe6d6" stroke="#5e564c" stroke-width="2"/><circle cx="540" cy="350" r="16" fill="#efe6d6" stroke="#5e564c" stroke-width="2"/>
+  <path d="M196 140 H304 M336 140 H444 M476 140 H584 M236 350 H364 M396 350 H524" fill="none" stroke="#8a8175" stroke-width="2"/>
+  <path d="M180 156 V334 M320 156 C 340 230, 360 250, 380 334 M600 156 C 580 230, 560 260, 540 334" fill="none" stroke="#c4a35a" stroke-width="3"/>
+  <text x="400" y="460" text-anchor="middle" font-size="16" fill="#3f3a33" font-family="sans-serif">cross-layer dissemination</text>
+
+</svg>

@@ -66,7 +66,7 @@ The bundled Chinese font covers only 黄彦晶. Other Chinese characters use a s
 
 `figure.src` is the site path, with a leading slash, pointing at the file in `public/`. `figure.alt` is the screen-reader description. `figure.caption` is the line under the thumbnail.
 
-`self: true` draws your name in gold. `corresponding: true` adds a dagger (†). `selected: true` shows the paper on the homepage. The publications page lists every paper, newest year first, whether or not it is selected.
+`self: true` draws your name in gold. `corresponding: true` adds a dagger (†). `selected: true` shows the paper on the homepage. Both lists follow the order of the `publications` array. Leave `year` unset when the citation does not state one.
 
 The figure is shown in full, not cropped. Clicking it opens a larger view of the same file. Escape or the close button dismisses it. Without JavaScript, the click opens the image file directly.
 
