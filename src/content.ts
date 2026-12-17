@@ -135,9 +135,9 @@ export const publications: Publication[] = [
       "Poses post-execution verification on a frozen π0 policy as a budget-aware choice among continuation, recovery, and a short probe. A decision network probes only when the predicted recovery advantage beats both direct alternatives.",
     selected: true,
     figure: {
-      src: "/figures/vla-probe.svg",
-      alt: "Schematic of a frozen policy choosing among continue, recover, and a short probe.",
-      caption: "Schematic of decision-directed verification: continue, recover, or probe.",
+      src: "/figures/cvpr-method.png",
+      alt: "Method diagram: a base vision-language-action model proposes an action chunk, a decision network estimates whether to continue, recover, or run a short probe, and the chosen action is executed.",
+      caption: "Method overview. The base policy proposes an action chunk, and a decision network chooses to continue, recover, or verify with a short probe.",
     },
   },
   {
@@ -154,9 +154,9 @@ export const publications: Publication[] = [
       "Models diffusion on a time-varying, reliability-weighted communication graph as node-level SIR dynamics. Transmission and mobility are chosen together, trading off coverage, communication energy, redundant transmission, and movement.",
     selected: true,
     figure: {
-      src: "/figures/sir-swarm.svg",
-      alt: "Schematic of susceptible, infected, and recovered compartments linked to a small robot communication graph.",
-      caption: "Schematic of policy-driven SIR diffusion on a swarm graph.",
+      src: "/figures/sir-method.png",
+      alt: "Method diagram in four modules: node-level SIR dynamics, theory-guided diffusion constraints, SIR-MAPPO actor-critic training, and decentralized execution.",
+      caption: "Method overview. Node-level SIR dynamics, stability constraints, SIR-MAPPO training, and decentralized execution.",
     },
   },
   {
@@ -175,9 +175,9 @@ export const publications: Publication[] = [
       "Treats multi-UAV ergodic coverage as flow matching between the team visitation measure and a task density. Receding-horizon planning stays with the nominal trajectory, while bounded residual policy learning absorbs model mismatch.",
     selected: true,
     figure: {
-      src: "/figures/uav-coverage.svg",
-      alt: "Schematic of three UAVs covering a shaded task-density field.",
-      caption: "Schematic of multi-UAV coverage against a task density.",
+      src: "/figures/uav-method.png",
+      alt: "Flowchart from a target density through reference flow, feature-space alignment, block-LQR planning, Riccati-ADMM coordination, receding-horizon MPC, and a bounded residual policy to UAV execution.",
+      caption: "Method overview. Target density is matched by a block-LQR plan, coordinated with Riccati-ADMM, then corrected by a bounded residual policy.",
     },
   },
   {
