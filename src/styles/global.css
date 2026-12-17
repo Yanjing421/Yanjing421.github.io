@@ -104,7 +104,7 @@ a {
 }
 
 .sidebar,
-.main {
+main {
   min-width: 0;
 }
 
@@ -113,7 +113,7 @@ a {
   top: 2rem;
 }
 
-.main:focus {
+main:focus {
   outline: none;
 }
 
@@ -269,11 +269,11 @@ h2 {
   font-weight: 600;
 }
 
-.main > .pub-section {
-  margin-top: 5.25rem;
+main > .pub-section {
+  margin-top: 4.5rem;
 }
 
-.main > .pub-section:first-child {
+main > .pub-section:first-child {
   margin-top: 0;
 }
 
