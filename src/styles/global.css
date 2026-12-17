@@ -467,6 +467,10 @@ main > .pub-section:first-child {
   color: var(--text-soft);
 }
 
+.lightbox figcaption:empty {
+  display: none;
+}
+
 .lightbox-close {
   position: absolute;
   top: 0.55rem;

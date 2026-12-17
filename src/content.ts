@@ -35,8 +35,8 @@ export type PaperFigure = {
   src: string;
   /** What the image shows. Read by screen readers. */
   alt: string;
-  /** One short line under the thumbnail and in the enlarged view. */
-  caption: string;
+  /** One short line under the thumbnail and in the enlarged view. Omit it to show the figure alone. */
+  caption?: string;
 };
 
 export type Publication = {
@@ -142,7 +142,6 @@ export const publications: Publication[] = [
     figure: {
       src: "/figures/cvpr-method.png",
       alt: "Method diagram: a base vision-language-action model proposes an action chunk, a decision network estimates whether to continue, recover, or run a short probe, and the chosen action is executed.",
-      caption: "Method overview. The base policy proposes an action chunk, and a decision network chooses to continue, recover, or verify with a short probe.",
     },
   },
   {
@@ -162,7 +161,6 @@ export const publications: Publication[] = [
     figure: {
       src: "/figures/sir-method.png",
       alt: "Method diagram in four modules: node-level SIR dynamics, theory-guided diffusion constraints, SIR-MAPPO actor-critic training, and decentralized execution.",
-      caption: "Method overview. Node-level SIR dynamics, stability constraints, SIR-MAPPO training, and decentralized execution.",
     },
   },
   {
@@ -183,7 +181,6 @@ export const publications: Publication[] = [
     figure: {
       src: "/figures/uav-method.png",
       alt: "Flowchart from a target density through reference flow, feature-space alignment, block-LQR planning, Riccati-ADMM coordination, receding-horizon MPC, and a bounded residual policy to UAV execution.",
-      caption: "Method overview. Target density is matched by a block-LQR plan, coordinated with Riccati-ADMM, then corrected by a bounded residual policy.",
     },
   },
   {

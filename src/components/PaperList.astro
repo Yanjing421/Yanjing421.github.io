@@ -44,7 +44,7 @@ function paperId(title: string): string {
                   decoding="async"
                 />
               </a>
-              <figcaption>{paper.figure.caption}</figcaption>
+              {paper.figure.caption && <figcaption>{paper.figure.caption}</figcaption>}
             </figure>
             <div class="paper-body">
               <h3>{paper.title}</h3>
