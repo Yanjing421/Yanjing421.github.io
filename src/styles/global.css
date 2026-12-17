@@ -15,6 +15,13 @@
   --line: #ebe6de;
   --card: #f4f3f1;
   --figure: #f7f4ee;
+  --frame: #f3eee4;
+  --portrait-top: #f8f4ec;
+  --portrait-bottom: #e7dfd0;
+  --icon-hover: #f7f3ea;
+  --selection: #f0e4c4;
+  --card-border: #cfc4b4;
+  --card-border-hover: #b7a78f;
   /* Decorative gold. Too light for small text on white (about 2.4:1). */
   --gold: #c4a35a;
   /* Same hue, darkened so text and links clear WCAG AA on white (about 4.6:1). */
@@ -24,6 +31,37 @@
   --sans: "Noto Sans", "Liberation Sans", "DejaVu Sans", "WenQuanYi Micro Hei",
     "Droid Sans Fallback", sans-serif;
   --shadow: 0 16px 36px rgba(52, 40, 16, 0.12), 0 2px 8px rgba(52, 40, 16, 0.06);
+}
+
+/* Preview only. Open /?palette=ink or /?palette=pine. The default stays gold. */
+html[data-palette="ink"] {
+  --line: #e3e8ee;
+  --card: #f3f6f9;
+  --figure: #f4f7fb;
+  --frame: #e7eef6;
+  --portrait-top: #f4f7fb;
+  --portrait-bottom: #d5e2f2;
+  --icon-hover: #e8f0f8;
+  --selection: #d6e4f5;
+  --card-border: #c5d0de;
+  --card-border-hover: #8aa0b8;
+  --gold: #3d6a9a;
+  --gold-ink: #1a365d;
+}
+
+html[data-palette="pine"] {
+  --line: #e3ebe6;
+  --card: #f3f7f4;
+  --figure: #f4f8f5;
+  --frame: #e6f0ea;
+  --portrait-top: #f3f7f4;
+  --portrait-bottom: #d3e6db;
+  --icon-hover: #e7f3ec;
+  --selection: #d7eadf;
+  --card-border: #c5d5cb;
+  --card-border-hover: #8aab98;
+  --gold: #3d7a5a;
+  --gold-ink: #1b4332;
 }
 
 *,
@@ -74,7 +112,7 @@ a {
 }
 
 ::selection {
-  background: #f0e4c4;
+  background: var(--selection);
   color: var(--text);
 }
 
@@ -123,7 +161,7 @@ main:focus {
   aspect-ratio: 4 / 5;
   border-radius: 18px;
   overflow: hidden;
-  background: #f3eee4;
+  background: var(--frame);
   box-shadow: var(--shadow);
 }
 
@@ -207,7 +245,7 @@ h1 {
 
 .icon-link:hover {
   color: var(--gold-ink);
-  background: #f7f3ea;
+  background: var(--icon-hover);
 }
 
 .icon-link svg {
@@ -312,7 +350,7 @@ main > .pub-section:first-child {
   gap: 0.85rem;
   align-items: start;
   padding: 0.85rem;
-  border: 2px solid #cfc4b4;
+  border: 2px solid var(--card-border);
   border-radius: 16px;
   background: #fff;
   box-shadow: 0 1px 2px rgba(40, 32, 16, 0.04);
@@ -326,7 +364,7 @@ main > .pub-section:first-child {
 
 .paper:hover,
 .paper:focus-within {
-  border-color: #b7a78f;
+  border-color: var(--card-border-hover);
 }
 
 .paper-figure {

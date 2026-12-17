@@ -21,6 +21,12 @@ const year = new Date().getFullYear();
     <meta name="theme-color" content="#ffffff" />
     <title>{title}</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline>
+      const palette = new URLSearchParams(location.search).get("palette");
+      if (palette === "ink" || palette === "pine") {
+        document.documentElement.dataset.palette = palette;
+      }
+    </script>
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
