@@ -12,44 +12,6 @@
   --text: #1c1b19;
   --text-soft: #3a3834;
   --muted: #6b6560;
-  --line: #ebe6de;
-  --card: #f4f3f1;
-  --figure: #f7f4ee;
-  --frame: #f3eee4;
-  --portrait-top: #f8f4ec;
-  --portrait-bottom: #e7dfd0;
-  --icon-hover: #f7f3ea;
-  --selection: #f0e4c4;
-  --card-border: #cfc4b4;
-  --card-border-hover: #b7a78f;
-  /* Decorative gold. Too light for small text on white (about 2.4:1). */
-  --gold: #c4a35a;
-  /* Same hue, darkened so text and links clear WCAG AA on white (about 4.6:1). */
-  --gold-ink: #8f7030;
-  --serif: "Noto Serif SC", "Noto Serif", "Songti SC", "STSong", "PMingLiU",
-    "Noto Serif CJK SC", Palatino, "Palatino Linotype", Georgia, serif;
-  --sans: "Noto Sans", "Liberation Sans", "DejaVu Sans", "WenQuanYi Micro Hei",
-    "Droid Sans Fallback", sans-serif;
-  --shadow: 0 16px 36px rgba(52, 40, 16, 0.12), 0 2px 8px rgba(52, 40, 16, 0.06);
-}
-
-/* Preview only. Open /?palette=ink or /?palette=pine. The default stays gold. */
-html[data-palette="ink"] {
-  --line: #e3e8ee;
-  --card: #f3f6f9;
-  --figure: #f4f7fb;
-  --frame: #e7eef6;
-  --portrait-top: #f4f7fb;
-  --portrait-bottom: #d5e2f2;
-  --icon-hover: #e8f0f8;
-  --selection: #d6e4f5;
-  --card-border: #c5d0de;
-  --card-border-hover: #8aa0b8;
-  --gold: #3d6a9a;
-  --gold-ink: #1a365d;
-}
-
-html[data-palette="pine"] {
   --line: #e3ebe6;
   --card: #f3f7f4;
   --figure: #f4f8f5;
@@ -60,8 +22,15 @@ html[data-palette="pine"] {
   --selection: #d7eadf;
   --card-border: #c5d5cb;
   --card-border-hover: #8aab98;
+  /* Decorative pine. Used for marks, not for small text. */
   --gold: #3d7a5a;
+  /* Darkened so names and links clear WCAG AA on white. */
   --gold-ink: #1b4332;
+  --serif: "Noto Serif SC", "Noto Serif", "Songti SC", "STSong", "PMingLiU",
+    "Noto Serif CJK SC", Palatino, "Palatino Linotype", Georgia, serif;
+  --sans: "Noto Sans", "Liberation Sans", "DejaVu Sans", "WenQuanYi Micro Hei",
+    "Droid Sans Fallback", sans-serif;
+  --shadow: 0 16px 36px rgba(52, 40, 16, 0.12), 0 2px 8px rgba(52, 40, 16, 0.06);
 }
 
 *,

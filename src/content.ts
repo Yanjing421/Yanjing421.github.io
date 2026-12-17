@@ -13,7 +13,7 @@
  * Both lists follow the order of this array.
  *
  * An about entry is either a string or a list of strings and
- * `{ advisor: "Name" }` parts. Advisor names render in gold.
+ * `{ advisor: "Name" }` parts. Advisor names render in the accent color.
  */
 
 export type AboutBlock = string | Array<string | { advisor: string }>;
