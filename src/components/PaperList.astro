@@ -34,7 +34,7 @@ function paperId(title: string): string {
     ) : (
       <div class="papers">
         {papers.map((paper, index) => (
-          <article class="paper" id={paperId(paper.title)}>
+          <article class:list={["paper", { beside: paper.layout === "beside" }]} id={paperId(paper.title)}>
             <figure class="paper-figure">
               <a class="figure-link" href={paper.figure.src}>
                 <img

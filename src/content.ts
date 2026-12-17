@@ -54,6 +54,11 @@ export type Publication = {
    * The publications page lists every paper either way.
    */
   selected: boolean;
+  /**
+   * "beside" puts the figure on the left and the text on the right.
+   * Omit it to stack the figure above the text.
+   */
+  layout?: "beside";
 };
 
 export type Profile = {
@@ -150,6 +155,7 @@ export const publications: Publication[] = [
       { name: "Yun Gao" },
     ],
     venue: "2026 American Control Conference (ACC). IEEE, 2026. pp. 2631–2636",
+    layout: "beside",
     summary:
       "Models diffusion on a time-varying, reliability-weighted communication graph as node-level SIR dynamics. Transmission and mobility are chosen together, trading off coverage, communication energy, redundant transmission, and movement.",
     selected: true,
