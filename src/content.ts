@@ -106,22 +106,26 @@ export const profile: Profile = {
   github: "#",
   linkedin: "#",
   interests: [
-    "Representation learning",
-    "Sequence models",
-    "Reliable machine learning",
+    "Embodied AI Infrastructure",
+    "Efficient Embodied Policy Training",
+    "Post-Deployment Execution",
+    "End-to-End VLA Systems",
+    "World-Action Models",
   ],
 };
 
 export const about: AboutBlock[] = [
-  "I am a PhD applicant working on machine learning. I care about models whose structure you can inspect, and about methods that stay dependable when data are scarce. This page is a short introduction and a place for selected papers.",
+  "I am an M.Phil. student in Robotics and Autonomous Systems at The Hong Kong University of Science and Technology (Guangzhou). I work on embodied AI, from how a policy is trained to what it should do after deployment, including end-to-end vision-language-action systems and world-action models.",
   [
-    "I have worked with ",
-    { advisor: "Prof. Alex Rivera" },
-    " and ",
-    { advisor: "Dr. Mei Chen" },
-    " on sparse sequence representations and on pipelines that keep each modality easy to replace.",
+    "I am a research assistant at the Institute of Integrative Service Robots, supervised by ",
+    { advisor: "Prof. Yiding Ji" },
+    ". My current work covers decision-directed verification for vision-language-action models, information diffusion in robot swarms, and distributed coverage for multi-UAV teams.",
   ],
-  "I did my undergraduate degree at Your University. I like reproducible experiments, careful writing, and small tools that make a research idea easier to test.",
+  [
+    "I received a B.Eng. in Communication Engineering from the Communication University of China. There I studied information propagation on social networks with ",
+    { advisor: "Prof. Fulian Yin" },
+    " at the State Key Laboratory of Media Convergence and Communication.",
+  ],
 ];
 
 export const publications: Publication[] = [
