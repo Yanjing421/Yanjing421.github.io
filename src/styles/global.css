@@ -101,11 +101,11 @@ a {
 }
 
 .layout {
-  width: min(1160px, calc(100% - 4rem));
+  width: min(1040px, calc(100% - 5rem));
   margin-inline: auto;
   display: grid;
-  grid-template-columns: 360px minmax(0, 1fr);
-  column-gap: 3.75rem;
+  grid-template-columns: 248px minmax(0, 1fr);
+  column-gap: 4.75rem;
   align-items: start;
   padding: 3.5rem 0 2.5rem;
 }
@@ -126,7 +126,7 @@ main:focus {
 
 .portrait-frame {
   position: relative;
-  width: min(100%, 228px);
+  width: 100%;
   margin-inline: auto;
   aspect-ratio: 1 / 1;
   border-radius: 18px;
@@ -250,7 +250,6 @@ h1 {
   font-size: 0.94rem;
   line-height: 1.4;
   color: var(--text-soft);
-  white-space: nowrap;
 }
 
 .interests li::before {
