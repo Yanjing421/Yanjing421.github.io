@@ -108,9 +108,7 @@ export const profile: Profile = {
   interests: [
     "Embodied AI Infrastructure",
     "Efficient Embodied Policy Training",
-    "Post-Deployment Execution",
-    "End-to-End VLA Systems",
-    "World-Action Models",
+    "VLA/World Models",
   ],
 };
 
