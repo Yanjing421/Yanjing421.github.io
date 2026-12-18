@@ -110,6 +110,8 @@ export const profile: Profile = {
     "Efficient Embodied Policy Training",
     "VLA/World Models",
   ],
+  portrait: "/portrait.jpg",
+  portraitAlt: "Portrait of Yanjing Huang",
 };
 
 export const about: AboutBlock[] = [
