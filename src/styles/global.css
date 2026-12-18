@@ -222,10 +222,14 @@ h1 {
 }
 
 .interests {
+  box-sizing: content-box;
+  width: max-content;
   margin-top: 1.45rem;
+  margin-left: 0;
   background: var(--card);
   border-radius: 14px;
   padding: 0.95rem 1rem 1.05rem;
+  transform: translateX(calc(-100% + 240px));
 }
 
 .interests h2 {
@@ -242,6 +246,7 @@ h1 {
   font-size: 0.94rem;
   line-height: 1.4;
   color: var(--text-soft);
+  white-space: nowrap;
 }
 
 .interests li::before {
@@ -511,6 +516,11 @@ main > .pub-section:first-child {
 
   .portrait-frame {
     width: min(100%, 220px);
+  }
+
+  .interests {
+    width: auto;
+    transform: none;
   }
 }
 
