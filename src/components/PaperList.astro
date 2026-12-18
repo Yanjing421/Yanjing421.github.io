@@ -35,17 +35,19 @@ function paperId(title: string): string {
       <div class="papers">
         {papers.map((paper, index) => (
           <article class:list={["paper", { beside: paper.layout === "beside" }]} id={paperId(paper.title)}>
-            <figure class="paper-figure">
-              <a class="figure-link" href={paper.figure.src}>
-                <img
-                  src={paper.figure.src}
-                  alt={paper.figure.alt}
-                  loading={index === 0 ? "eager" : "lazy"}
-                  decoding="async"
-                />
-              </a>
-              {paper.figure.caption && <figcaption>{paper.figure.caption}</figcaption>}
-            </figure>
+            {paper.figure && (
+              <figure class="paper-figure">
+                <a class="figure-link" href={paper.figure.src}>
+                  <img
+                    src={paper.figure.src}
+                    alt={paper.figure.alt}
+                    loading={index === 0 ? "eager" : "lazy"}
+                    decoding="async"
+                  />
+                </a>
+                {paper.figure.caption && <figcaption>{paper.figure.caption}</figcaption>}
+              </figure>
+            )}
             <div class="paper-body">
               <h3>{paper.title}</h3>
               <p class="authors">

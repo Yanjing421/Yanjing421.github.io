@@ -4,7 +4,7 @@
  * Portrait: set `portrait` to a public path such as "/portrait.jpg"
  * and put the file in `public/`. Leave it unset for the initials placeholder.
  *
- * Publications: `figure.src` is a file in `public/` with a leading slash,
+ * Publications: omit `figure` for a citation with no image. `figure.src` is a file in `public/` with a leading slash,
  * for example "/figures/my-figure.svg". `figure.alt` is the screen-reader
  * text. `figure.caption` is the line under the image and in the large view.
  * Clicking the image opens that same file larger.
@@ -48,7 +48,8 @@ export type Publication = {
   year?: number;
   /** One or two sentences. */
   summary: string;
-  figure: PaperFigure;
+  /** Omit it to show the citation without a figure. */
+  figure?: PaperFigure;
   /**
    * When true, the paper is included under Selected Publications.
    * The publications page lists every paper either way.
@@ -196,11 +197,6 @@ export const publications: Publication[] = [
     summary:
       "Studies adaptive filtering and compensation so coverage control can keep working under coordinated cyber attacks.",
     selected: false,
-    figure: {
-      src: "/figures/resilient-coverage.svg",
-      alt: "Schematic of a coverage region with one compromised neighbor filtered out and a compensation correction.",
-      caption: "Schematic of filtering and compensation under a coordinated attack.",
-    },
   },
   {
     title:
@@ -218,10 +214,5 @@ export const publications: Publication[] = [
     summary:
       "Models information dissemination on networks that couple online and offline channels, and quantifies how the two layers interact.",
     selected: false,
-    figure: {
-      src: "/figures/coupled-networks.svg",
-      alt: "Schematic of an online layer and an offline layer joined by a few cross links.",
-      caption: "Schematic of coupled online and offline dissemination networks.",
-    },
   },
 ];
