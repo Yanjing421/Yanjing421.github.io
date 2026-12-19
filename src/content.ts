@@ -121,7 +121,7 @@ export const about: AboutBlock[] = [
     ".",
   ],
   "Prior to this, I received a B.Eng. in Communication Engineering from the Communication University of China.",
-  "In the first year of the M.Phil., I mainly worked on UAV and multi-agent research. In the second year I began working on robot manipulation. My current research focuses on embodied AI, from how a policy is trained to what it should do after deployment, including end-to-end vision-language-action systems and world-action models.",
+  "I spent the first year of the M.Phil. mainly on UAV and multi-agent research, and began working on robot manipulation in the second year. My current research focuses on embodied AI, from how a policy is trained to what it should do after deployment, including end-to-end vision-language-action systems and world-action models.",
 ];
 
 export const publications: Publication[] = [
