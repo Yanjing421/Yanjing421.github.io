@@ -96,7 +96,7 @@ export const profile: Profile = {
   nameZh: "黄彦晶",
   nameEn: "Yanjing Huang",
   initials: "YH",
-  role: "M.Phil. student",
+  role: "Second-year M.Phil. student",
   affiliation: "HKUST (Guangzhou)",
   email: "yhuang403@connect.hkust-gz.edu.cn",
   location: "China Guangdong",
