@@ -136,7 +136,7 @@ export const publications: Publication[] = [
       { name: "Yiding Ji" },
     ],
     venue:
-      "The IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR) 2027 (under review)",
+      "(under review)",
     summary:
       "Poses post-execution verification on a frozen π0 policy as a budget-aware choice among continuation, recovery, and a short probe. A decision network probes only when the predicted recovery advantage beats both direct alternatives.",
     selected: true,
